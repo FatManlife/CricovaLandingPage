@@ -1,4 +1,4 @@
-import heroImage from "../assets/podvali-krikova-1-e1596197552118.png";
+import heroImage from "../assets/wine-background-uk1erk0z2ou1t1w9.jpg";
 
 const Hero = () => {
     return (
@@ -14,6 +14,7 @@ const Hero = () => {
                 <p className="text-lg mb-6"> Arome elegante, tradiție moldovenească și calitate recunoscută
                     internațional.</p>
                 <a
+                    href="#contact"
                     className="bg-yellow-500 text-black px-6 py-3 rounded-md font-semibold hover:bg-yellow-400"
                 >
                     Comandă acum

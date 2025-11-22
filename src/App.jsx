@@ -3,6 +3,7 @@ import About from './components/About'
 import Benefits from './components/Benefits'
 import Gallery from './components/Gallery'
 import Comments from './components/Comments'
+import Contacts from './components/Contact'
 
 function App() {
   return (
@@ -12,6 +13,7 @@ function App() {
       <Benefits />
       <Gallery />
       <Comments />
+      <Contacts />
     </>
   )
 }
